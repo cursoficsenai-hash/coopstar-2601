@@ -29,7 +29,7 @@ export default function Hero() {
             </h1>
             
             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed max-w-xl">
-              Mais de 9 anos de experiência conectando você ao sucesso através de coletas e entregas corporativas eficientes e seguras. Atendimento 24h para você não parar.
+              Mais de 12 anos de experiência conectando você ao sucesso através de coletas e entregas corporativas eficientes e seguras. Atendimento 24h para você não parar.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
